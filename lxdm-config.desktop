@@ -1,0 +1,10 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Konfiguracja LXDM
+Comment=Otwórz ustawienia menedżera logowania LXDM
+Exec=gksudo lxdm-config
+Icon=lxdm-config
+Terminal=false
+Categories=Settings;System;
+StartupNotify=true
